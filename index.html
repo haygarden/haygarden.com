@@ -1,0 +1,622 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ООО «Хайгарден» — поставки Кальциоферрита (VTA Calcoferrit®)</title>
+<meta name="description" content="ООО «Хайгарден» поставляет и продаёт Кальциоферрит (VTA Calcoferrit®) — средство VTA Austria GmbH для защиты канализационных сетей от сероводорода, запаха и коррозии.">
+<!-- Телефон компании: впишите номер, например content="+7 (000) 000-00-00", — он появится в шапке и подвале -->
+<meta name="company-phone" content="">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%2322272B'/%3E%3Ccircle cx='16' cy='16' r='10' fill='%23E4E5E1'/%3E%3Cpath d='M6.4 19h19.2A10 10 0 0 1 6.4 19z' fill='%23E3B505'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/fira-condensed-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/fira-condensed-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Fira Cond";src:url(fonts/fira-condensed-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Fira Cond";src:url(fonts/fira-condensed-Medium.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Fira Cond";src:url(fonts/fira-condensed-SemiBold.woff2) format("woff2");font-weight:600;font-display:swap}
+
+:root{
+  --concrete:#E4E5E1;
+  --slab:#F3F3F0;
+  --ink:#22272B;
+  --steel:#5F676E;
+  --rule:#C3C6C0;
+  --sulfur:#E3B505;
+  --night-text:#C9CDCF;
+  --wrap:1200px;
+  --pad:clamp(20px,4vw,40px);
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--concrete);color:var(--ink);font:400 18px/1.55 "Fira Cond","Fira Sans Condensed","Roboto Condensed","Arial Narrow",sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,summary{text-wrap:balance}p,li,dd{text-wrap:pretty}
+img,svg{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{margin:0;font-weight:600;line-height:1.06;letter-spacing:-.01em}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--sulfur);outline-offset:3px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;font:600 18px/1 "Fira Cond",sans-serif;text-decoration:none;border:2px solid var(--ink);background:var(--sulfur);color:var(--ink);cursor:pointer;transition:background .15s,color .15s}
+.btn:hover{background:var(--ink);color:var(--sulfur)}
+.btn--ghost{background:transparent}
+.btn--ghost:hover{background:var(--ink);color:var(--concrete)}
+
+/* ── Шапка ── */
+.top{position:sticky;top:0;z-index:30;background:var(--concrete);border-bottom:2px solid var(--ink)}
+.top .wrap{display:flex;align-items:center;gap:24px;min-height:74px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+.logo svg{width:36px;height:36px;flex:none}
+.logo b{display:block;font-size:24px;font-weight:600;line-height:1}
+.logo small{display:block;font-size:14px;color:var(--steel);margin-top:4px;line-height:1;white-space:nowrap}
+@media (max-width:360px){.top .logo small{display:none}}
+.nav{display:flex;gap:20px}
+.nav a{text-decoration:none;font-weight:500;font-size:17px;padding:6px 0;border-bottom:3px solid transparent}
+.nav a:hover{border-bottom-color:var(--sulfur)}
+.phone{font-weight:600;font-size:18px;text-decoration:none;white-space:nowrap;border:2px solid var(--ink);padding:8px 14px;background:var(--sulfur)}
+.phone:hover{background:var(--ink);color:var(--sulfur)}
+.menu-btn{display:none;align-items:center;gap:10px;min-height:44px;padding:0 14px;border:2px solid var(--ink);background:transparent;font:600 17px "Fira Cond",sans-serif;color:var(--ink);cursor:pointer}
+.menu-btn i{position:relative;width:18px;height:2px;background:currentColor}
+.menu-btn i:before,.menu-btn i:after{content:"";position:absolute;left:0;width:18px;height:2px;background:currentColor;transition:transform .2s}
+.menu-btn i:before{top:-6px}.menu-btn i:after{top:6px}
+.menu-open .menu-btn i{background:transparent}
+.menu-open .menu-btn i:before{transform:translateY(6px) rotate(45deg)}
+.menu-open .menu-btn i:after{transform:translateY(-6px) rotate(-45deg)}
+
+/* ── Первый экран ── */
+.hero{padding:clamp(40px,6vw,80px) 0 clamp(44px,6vw,80px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(34px,3.8vw,56px)}
+.hero .lead{font-size:clamp(19px,1.6vw,21px);max-width:33em;margin:24px 0 30px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+
+/* интерактивная схема */
+.pipe{background:var(--slab);border:2px solid var(--ink);padding:18px 18px 0}
+.pipe svg{width:100%}
+.d-t{font:500 15px "Fira Cond",sans-serif;fill:var(--ink)}
+.d-s{font:400 14px "Fira Cond",sans-serif;fill:var(--steel)}
+.d-f{font:600 19px "Fira Cond",sans-serif;fill:var(--ink)}
+.d-l{fill:none;stroke:var(--ink)}
+.d-f--sm{font-size:17px}
+.z{transition:opacity .3s}
+.pipe[data-current="water"] .z:not(.z-water),
+.pipe[data-current="air"] .z:not(.z-air),
+.pipe[data-current="wall"] .z:not(.z-wall){opacity:.16}
+.pipe[data-current="wall"] .z-wall path.arc{stroke-width:14}
+@keyframes rise{0%{transform:translateY(0);opacity:0}15%{opacity:1}100%{transform:translateY(-34px);opacity:0}}
+.bub{animation:rise 3.2s ease-in infinite;transform-box:fill-box}
+.bub:nth-of-type(2){animation-delay:1.1s}.bub:nth-of-type(3){animation-delay:2.2s}
+.zones{display:flex;flex-wrap:wrap;margin:14px -18px 0;border-top:2px solid var(--ink)}
+.zones button{flex:1 1 0;font:500 16px/1.1 "Fira Cond",sans-serif;color:var(--steel);background:var(--slab);border:0;border-right:1px solid var(--rule);padding:13px 10px;cursor:pointer}
+.zones button:last-child{border-right:0}
+.zones button[aria-selected="true"]{background:var(--sulfur);color:var(--ink);font-weight:600}
+.zones button:hover{color:var(--ink)}
+.zone-text{margin:0 -18px;padding:14px 18px 16px;border-top:1px solid var(--rule);font-size:16px;color:var(--steel);min-height:78px}
+.zone-text p{margin:0}
+
+/* полоса фактов */
+.facts{background:var(--ink);color:var(--night-text)}
+.facts ul{list-style:none;margin:0;padding:clamp(26px,3vw,36px) 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.facts li{border-left:3px solid var(--sulfur);padding-left:16px;font-size:16px;line-height:1.4}
+.facts b{display:block;color:#fff;font-size:20px;font-weight:600;margin-bottom:4px}
+
+/* ── Секции ── */
+.sec{padding:clamp(60px,8vw,104px) 0}
+.sec--slab{background:var(--slab);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.sec h2{font-size:clamp(32px,3.6vw,48px);max-width:20ch;margin-bottom:20px}
+.intro{color:var(--steel);max-width:40em;margin-bottom:clamp(28px,4vw,44px);font-size:19px}
+.cols{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:start}
+
+/* о компании */
+.about p{max-width:34em}
+.services{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.services li{display:grid;grid-template-columns:minmax(0,.55fr) minmax(0,1fr);gap:20px;padding:20px 0;border-bottom:1px solid var(--rule)}
+.services b{font-size:21px;font-weight:600;line-height:1.2}
+.services span{color:var(--steel)}
+
+/* продукт */
+.gains{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px clamp(24px,4vw,56px)}
+.gains li{padding-left:26px;position:relative;color:var(--steel)}
+.gains li:before{content:"";position:absolute;left:0;top:.38em;width:12px;height:12px;background:var(--sulfur);border:2px solid var(--ink)}
+.gains b{display:block;color:var(--ink);font-size:21px;font-weight:600;margin-bottom:4px}
+
+/* проблема */
+.harm{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin-top:8px;border-top:2px solid var(--ink)}
+.harm > div{padding:24px 28px 4px 0}
+.harm > div + div{padding-left:28px;border-left:1px solid var(--rule)}
+.harm h3{font-size:23px;margin-bottom:10px}
+.harm p{color:var(--steel)}
+
+/* двойное действие */
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:2px solid var(--ink);background:var(--concrete)}
+.duo > div{padding:clamp(22px,3vw,36px)}
+.duo > div + div{border-left:2px solid var(--ink)}
+.duo .tag{display:inline-block;font-size:15px;font-weight:600;background:var(--sulfur);padding:2px 8px;margin-bottom:14px}
+.duo h3{font-size:clamp(24px,2.4vw,30px);margin-bottom:12px}
+.duo p{color:var(--steel);margin:0}
+.notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:36px}
+.notes p{margin:0;font-size:17px;color:var(--steel)}
+.notes strong{display:block;font-weight:600;color:var(--ink);font-size:19px;margin-bottom:4px}
+
+/* результаты */
+.tabs{display:flex;flex-wrap:wrap;border-bottom:2px solid var(--ink)}
+.tabs button{font:500 18px/1 "Fira Cond",sans-serif;color:var(--steel);background:none;border:0;padding:14px 20px 12px;cursor:pointer;border-bottom:4px solid transparent;margin-bottom:-2px}
+.tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--sulfur);font-weight:600}
+.tabs button:hover{color:var(--ink)}
+.panel{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);padding-top:32px}
+.panel h3{font-size:26px;margin-bottom:8px}
+.when{font-size:15px;color:var(--steel);margin-bottom:14px}
+.panel table{width:100%;border-collapse:collapse;margin-top:18px;font-variant-numeric:tabular-nums}
+.panel caption{text-align:left;font-size:14px;color:var(--steel);padding-bottom:6px}
+.panel th,.panel td{padding:9px 8px;border-bottom:1px solid var(--rule);text-align:right;font-size:17px}
+.panel th:first-child{text-align:left;font-weight:500;padding-left:0}
+.panel thead th{font-size:14px;color:var(--steel);font-weight:500;border-bottom:2px solid var(--ink)}
+.panel td.max{font-weight:600}
+.panel figure{margin:0}
+.zoom{display:block;position:relative;border:1px solid var(--rule);background:#fff;cursor:zoom-in}
+.zoom span{position:absolute;right:10px;bottom:10px;background:var(--ink);color:#fff;font-size:14px;padding:4px 10px;opacity:0;transition:opacity .15s}
+.zoom:hover span,.zoom:focus-visible span{opacity:1}
+.panel figcaption{font-size:14px;color:var(--steel);margin-top:10px}
+.mak{background:var(--sulfur);padding:0 6px;font-weight:600}
+
+/* мониторинг */
+.night{background:var(--ink);color:var(--night-text)}
+.night h2{color:#fff}
+.night .intro{color:var(--night-text)}
+.chain{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
+.chain li{position:relative;padding:22px 24px 0 0;border-top:2px solid #4A5157;font-size:17px}
+.chain li:before{content:"";position:absolute;top:-8px;left:0;width:14px;height:14px;background:var(--sulfur);transform:rotate(45deg)}
+.chain b{display:block;color:#fff;font-size:21px;font-weight:600;margin-bottom:4px}
+
+/* как мы работаем */
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:s}
+.steps li{background:var(--slab);border:2px solid var(--ink);padding:22px 22px 24px}
+.steps li:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:52px;height:52px;background:var(--sulfur);border:2px solid var(--ink);font-size:26px;font-weight:600;line-height:1;margin-bottom:18px}
+.steps b{display:block;font-size:22px;font-weight:600;margin-bottom:6px}
+.steps span{color:var(--steel);font-size:17px}
+
+/* вопросы */
+.faq{border-top:2px solid var(--ink);max-width:900px}
+.faq details{border-bottom:1px solid var(--rule)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 0;font-size:clamp(20px,2vw,23px);font-weight:500}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";flex:none;width:34px;height:34px;display:grid;place-items:center;border:2px solid var(--ink);font-weight:600;line-height:1;transition:background .15s}
+.faq summary:hover:after{background:var(--sulfur)}
+.faq details[open] summary:after{content:"−";background:var(--sulfur)}
+.faq details p{max-width:44em;color:var(--steel);margin:0 0 22px}
+
+.statement{padding:clamp(52px,7vw,92px) 0}
+.statement p{margin:0;font-size:clamp(28px,3.4vw,46px);font-weight:600;line-height:1.12;max-width:26ch}
+
+/* подвал */
+.foot{background:var(--ink);color:var(--night-text);padding:clamp(48px,6vw,72px) 0 28px}
+.fgrid{display:grid;grid-template-columns:1.3fr .8fr 1fr;gap:clamp(28px,4vw,56px)}
+.foot .logo b{color:#fff}
+.foot .logo small{color:#9AA1A7}
+.foot p{margin:16px 0 0;max-width:28em}
+.foot h2{font-size:15px;font-weight:500;color:#9AA1A7;margin-bottom:12px;letter-spacing:0}
+.foot nav{display:grid;gap:8px}
+.foot nav a{text-decoration:none;color:#fff}
+.foot nav a:hover{color:var(--sulfur)}
+.foot .name{display:block;color:#fff;font-weight:600;font-size:20px;margin-bottom:4px}
+.foot .phone{display:inline-block;margin-top:18px;color:var(--ink)}
+.legal{margin-top:48px;padding-top:18px;border-top:1px solid #3B4248;font-size:14px;color:#9AA1A7;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 28px}
+.legal p{margin:0;max-width:60em}
+
+/* просмотр протоколов */
+.lb{border:2px solid var(--ink);padding:0;width:min(1240px,94vw);max-width:none;background:var(--slab);overflow:visible}
+.lb::backdrop{background:rgba(34,39,43,.86)}
+.lb:focus{outline:none}
+.lb__fig{margin:0;padding:14px}
+.lb__img{width:100%;max-height:78vh;object-fit:contain;background:#fff}
+.lb__cap{font-size:16px;color:var(--steel);padding-top:10px}
+.lb__btn{position:absolute;width:44px;height:44px;border:2px solid var(--ink);background:var(--sulfur);font-size:24px;line-height:1;cursor:pointer;color:var(--ink)}
+.lb__close{top:-22px;right:-22px}
+.lb__prev{left:-22px;top:calc(50% - 22px)}
+.lb__next{right:-22px;top:calc(50% - 22px)}
+
+/* ── Адаптив ── */
+@media (max-width:1024px){
+  .menu-btn{display:inline-flex}
+  .nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;background:var(--concrete);border-bottom:2px solid var(--ink);padding:4px var(--pad) 18px}
+  .menu-open .nav{display:flex}
+  .nav a{font-size:21px;padding:13px 0;border-bottom:1px solid var(--rule)}
+  .hero .wrap,.cols{grid-template-columns:1fr}
+  .hero h1{max-width:20ch}
+  .pipe{max-width:640px}
+  .facts ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .gains{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .panel{grid-template-columns:1fr}
+  .chain{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:36px}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .fgrid{grid-template-columns:1fr 1fr}
+  .fgrid > div:first-child{grid-column:1/-1}
+}
+@media (max-width:680px){
+  body{font-size:17px}
+  .top .wrap{min-height:64px;gap:12px}
+  .logo b{font-size:21px}
+  .logo small{font-size:13px}
+  .logo svg{width:30px;height:30px}
+  .top .phone{display:none}
+  .facts ul,.gains,.harm,.duo,.notes,.chain,.steps,.fgrid{grid-template-columns:1fr}
+  .harm > div,.harm > div + div{padding:20px 0 4px;border-left:0}
+  .harm > div + div{border-top:1px solid var(--rule)}
+  .duo > div + div{border-left:0;border-top:2px solid var(--ink)}
+  .services li{grid-template-columns:1fr;gap:4px}
+  .tabs{display:grid;grid-template-columns:repeat(3,1fr)}
+  .tabs button{padding:12px 6px 10px;font-size:15px;line-height:1.2}
+  .actions .btn{flex:1 1 100%}
+  .pipe .call,.pipe .d-s,.pipe .bt{display:none}
+  .pipe .d-f{font-size:23px}
+  .pipe .d-f--sm{font-size:21px}
+  .pipe .d-t{font-size:20px}
+  .steps li{display:grid;grid-template-columns:48px 1fr;column-gap:16px;padding:18px}
+  .steps li:before{grid-row:1 / span 2;width:44px;height:44px;font-size:20px;margin:0}
+  .steps b,.steps span{grid-column:2}
+  .lb__fig{padding-bottom:70px}
+  .zones button{flex-basis:50%;border-bottom:1px solid var(--rule)}
+  .lb__close{top:8px;right:8px}
+  .lb__prev{left:8px}.lb__next{right:8px}
+  .lb__prev,.lb__next{top:auto;bottom:8px}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="ООО «Хайгарден» — в начало страницы">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="#22272B"/><circle cx="16" cy="16" r="10" fill="#E4E5E1"/><path d="M6.4 19h19.2A10 10 0 0 1 6.4 19z" fill="#E3B505"/></svg>
+      <span><b>Хайгарден</b><small>Поставки Кальциоферрита</small></span>
+    </a>
+    <nav class="nav" id="menu" aria-label="Разделы сайта">
+      <a href="#about">О&nbsp;компании</a>
+      <a href="#product">Кальциоферрит</a>
+      <a href="#how">Как работает</a>
+      <a href="#results">Результаты</a>
+      <a href="#faq">Вопросы</a>
+    </nav>
+    <a class="phone" data-phone data-phone-wrap href="#" hidden></a>
+    <button class="menu-btn" type="button" data-menu-btn aria-controls="menu" aria-expanded="false"><i aria-hidden="true"></i>Меню</button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Поставляем Кальциоферрит для защиты канализации от&nbsp;сероводорода</h1>
+        <p class="lead">ООО «Хайгарден» занимается поставками и&nbsp;продажей Кальциоферрита (VTA&nbsp;Calcoferrit®)&nbsp;— средства австрийской компании VTA Austria GmbH. Оно убирает запах в&nbsp;канализационных сетях и&nbsp;защищает коллекторы от&nbsp;коррозии. Мы помогаем подобрать точку дозирования и&nbsp;вариант хранения, а&nbsp;по&nbsp;запросу подключаем онлайн-мониторинг сероводорода.</p>
+        <div class="actions">
+          <a class="btn" href="#about">Что&nbsp;мы делаем</a>
+          <a class="btn btn--ghost" href="#results">Результаты измерений</a>
+        </div>
+      </div>
+
+      <div class="pipe" data-tabs>
+        <svg viewBox="0 0 560 470" role="img" aria-labelledby="pT pD">
+          <title id="pT">Разрез канализационного коллектора</title>
+          <desc id="pD">В воде и отложениях белки распадаются до сульфидов и выделяется сероводород. Над водой он окисляется до сернистой и серной кислоты, которая разрушает свод коллектора.</desc>
+          <defs>
+            <clipPath id="inner"><circle cx="270" cy="235" r="168"/></clipPath>
+            <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 9 5 0 9z" fill="#22272B"/></marker>
+            <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#B7BAB3" stroke-width="2"/></pattern>
+          </defs>
+          <circle cx="270" cy="235" r="204" fill="url(#hatch)" stroke="#22272B" stroke-width="2"/>
+          <circle cx="270" cy="235" r="168" fill="#FBFBF9" stroke="#22272B" stroke-width="2"/>
+          <g class="z z-wall">
+            <path class="arc" d="M152 115 A168 168 0 0 1 388 115" fill="none" stroke="#E3B505" stroke-width="10" stroke-dasharray="3 7"/>
+            <g class="call"><path d="M388 115 L470 66" stroke="#22272B"/><circle cx="388" cy="115" r="3" fill="#22272B"/><text x="474" y="62" class="d-t">коррозия</text></g>
+          </g>
+          <g class="z z-water">
+            <g clip-path="url(#inner)">
+              <rect x="90" y="267" width="360" height="200" fill="#C9CFCC"/>
+              <rect x="90" y="347" width="360" height="120" fill="#A9AFAA"/>
+              <path d="M90 267 Q135 259 180 267 T270 267 T360 267 T450 267" fill="none" stroke="#22272B" stroke-width="1.5"/>
+            </g>
+            <g fill="#E3B505" stroke="#22272B" stroke-width="1.5">
+              <circle cx="330" cy="293" r="15"/><circle cx="286" cy="307" r="12"/>
+              <circle class="bub" cx="356" cy="317" r="4"/><circle class="bub" cx="310" cy="282" r="3.5"/><circle class="bub" cx="262" cy="290" r="3.5"/>
+            </g>
+            <text class="bt" x="330" y="298" text-anchor="middle" style="font:600 12px 'Fira Cond',sans-serif;fill:#22272B">H₂S</text>
+            <text x="312" y="339" class="d-t">белки</text>
+            <path d="M304 334 H262" class="d-l" stroke-width="1.8" marker-end="url(#ar)"/>
+            <text x="254" y="339" text-anchor="end" class="d-t">сульфиды</text>
+            <text x="270" y="379" text-anchor="middle" class="d-f d-f--sm">SO₄²⁻</text>
+            <path d="M244 364 L224 347" class="d-l" stroke-width="1.8" marker-end="url(#ar)"/>
+            <g class="call"><g stroke="#22272B" stroke-width="1"><path d="M404 286 H486"/><path d="M344 372 H486"/></g><g fill="#22272B"><circle cx="404" cy="286" r="3"/><circle cx="344" cy="372" r="3"/></g><text x="490" y="291" class="d-t">стоки</text><text x="490" y="377" class="d-t">ил</text></g>
+          </g>
+          <g class="z z-air">
+            <path d="M200 181 A100 100 0 0 1 336 171" class="d-l" stroke-width="2.4" marker-end="url(#ar)"/>
+            <text x="190" y="189" text-anchor="end" class="d-f">H₂S</text>
+            <text x="270" y="127" text-anchor="middle" class="d-f">H₂SO₃</text>
+            <text x="352" y="189" class="d-f">H₂SO₄</text>
+            <path d="M372 201 V261" class="d-l" stroke-width="2.4" marker-end="url(#ar)"/>
+            <g class="d-l" stroke-width="1.8"><path d="M150 265 V231" marker-end="url(#ar)"/><path d="M170 265 V231" marker-end="url(#ar)"/><path d="M190 265 V231" marker-end="url(#ar)"/></g>
+            <text x="170" y="219" text-anchor="middle" class="d-s">летучие сульфиды</text>
+          </g>
+        </svg>
+        <div class="zones" role="tablist" aria-label="Зоны коллектора">
+          <button type="button" role="tab" id="zt0" aria-controls="zp0" aria-selected="true" data-key="all">Вся схема</button>
+          <button type="button" role="tab" id="zt1" aria-controls="zp1" aria-selected="false" data-key="water">В&nbsp;воде</button>
+          <button type="button" role="tab" id="zt2" aria-controls="zp2" aria-selected="false" data-key="air">Над водой</button>
+          <button type="button" role="tab" id="zt3" aria-controls="zp3" aria-selected="false" data-key="wall">Свод</button>
+        </div>
+        <div class="zone-text">
+          <p role="tabpanel" id="zp0" aria-labelledby="zt0">Так в&nbsp;коллекторе появляются запах и&nbsp;коррозия. Выберите зону, чтобы увидеть, что&nbsp;в&nbsp;ней происходит.</p>
+          <p role="tabpanel" id="zp1" aria-labelledby="zt1">Без&nbsp;кислорода в&nbsp;стоках и&nbsp;иле начинается гниение: белки распадаются до&nbsp;сульфидов, сульфат‑ион восстанавливается, выделяется сероводород.</p>
+          <p role="tabpanel" id="zp2" aria-labelledby="zt2">Летучие сульфиды поднимаются над водой и&nbsp;окисляются&nbsp;— сначала до&nbsp;сернистой, затем до&nbsp;серной кислоты.</p>
+          <p role="tabpanel" id="zp3" aria-labelledby="zt3">Серная кислота оседает на&nbsp;своде и&nbsp;разъедает бетон и&nbsp;чугун. Отсюда дорогой ремонт сетей.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="facts" aria-label="Коротко">
+    <div class="wrap">
+      <ul>
+        <li><b>VTA Austria GmbH</b>Производитель Кальциоферрита, Австрия</li>
+        <li><b>Двойное действие</b>Связанный кислород и&nbsp;осаждение серы</li>
+        <li><b>От&nbsp;−1 до&nbsp;60&nbsp;°C</b>Температура стоков в&nbsp;полевых измерениях</li>
+        <li><b>Мониторинг H₂S</b>Подключаем по&nbsp;запросу заказчика</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec about" id="about">
+    <div class="wrap cols">
+      <div>
+        <h2>ООО «Хайгарден»</h2>
+        <p>Мы поставляем и&nbsp;продаём Кальциоферрит&nbsp;— средство против сероводорода, запаха и&nbsp;коррозии в&nbsp;канализационных сетях. Его выпускает австрийская компания VTA Austria GmbH.</p>
+        <p>Работаем не&nbsp;только с&nbsp;поставкой: помогаем встроить средство в&nbsp;работу конкретного объекта и&nbsp;добиться результата с&nbsp;наименьшими затратами.</p>
+      </div>
+      <ul class="services">
+        <li><b>Поставка и&nbsp;продажа</b><span>Кальциоферрит (VTA Calcoferrit®) производства VTA Austria GmbH.</span></li>
+        <li><b>Консультация на&nbsp;объекте</b><span>Подбираем точку дозирования и&nbsp;вариант хранения под&nbsp;условия объекта.</span></li>
+        <li><b>Мониторинг сероводорода</b><span>По&nbsp;запросу: датчик H₂S, GPS-терминал и&nbsp;сервер, подача по&nbsp;фактической концентрации газа.</span></li>
+        <li><b>Настройка дозы</b><span>Когда сероводорода стало мало, снижаем подачу до&nbsp;минимальной&nbsp;— эффект сохраняется.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec sec--slab" id="product">
+    <div class="wrap">
+      <h2>Кальциоферрит (VTA&nbsp;Calcoferrit®)</h2>
+      <p class="intro">Органическое средство для&nbsp;канализационных сетей: убирает запах и&nbsp;защищает сооружения от&nbsp;коррозии. Работает на&nbsp;всём участке от&nbsp;сброса стоков в&nbsp;сеть до&nbsp;очистных сооружений.</p>
+      <ul class="gains">
+        <li><b>Запаха нет</b>Убирает тот, что&nbsp;уже есть, и&nbsp;не&nbsp;даёт появиться новому.</li>
+        <li><b>Коррозии меньше</b>Сети и&nbsp;оборудование служат дольше, обслуживание обходится дешевле.</li>
+        <li><b>Стоки чище</b>Качество сточных вод улучшается.</li>
+        <li><b>Без&nbsp;сложной техники</b>Часто можно обойтись без&nbsp;дорогих измерительных и&nbsp;регулирующих систем.</li>
+        <li><b>Органическая основа</b>Экологически устойчивое и&nbsp;надёжное средство.</li>
+        <li><b>Выше эффективность</b>По&nbsp;сравнению с&nbsp;привычными средствами против запаха.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec" id="problem">
+    <div class="wrap">
+      <h2>Откуда в&nbsp;сети берётся сероводород</h2>
+      <p class="intro">До&nbsp;очистных сооружений стоки идут долго&nbsp;— иногда по&nbsp;трубопроводам длиной в&nbsp;километры. За&nbsp;это время растворённый кислород заканчивается, начинается гниение, и&nbsp;среди газов брожения появляется сероводород, часто в&nbsp;высокой концентрации.</p>
+      <div class="harm">
+        <div>
+          <h3>Опасен для&nbsp;людей</h3>
+          <p>Газ токсичен. Он повышает риски для&nbsp;здоровья персонала сетей и&nbsp;жителей соседних домов.</p>
+        </div>
+        <div>
+          <h3>Разрушает сооружения</h3>
+          <p>Над водой сероводород превращается в&nbsp;серную кислоту. Она быстро повреждает бетон и&nbsp;чугун, а&nbsp;восстановление обходится дорого.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec--slab" id="how">
+    <div class="wrap">
+      <h2>Двойное действие в&nbsp;одном средстве</h2>
+      <p class="intro">Сбалансированный и&nbsp;стабильный состав работает в&nbsp;две стороны сразу: не&nbsp;даёт сероводороду появиться и&nbsp;убирает тот, что&nbsp;уже есть.</p>
+      <div class="duo">
+        <div>
+          <span class="tag">Предотвращает</span>
+          <h3>Связанный кислород</h3>
+          <p>Кальциоферрит не&nbsp;даёт стокам уйти в&nbsp;анаэробное состояние. Без&nbsp;него не&nbsp;запускаются процессы, в&nbsp;которых образуются сероводород и&nbsp;другие пахучие вещества,&nbsp;— значит, нет и&nbsp;кислоты.</p>
+        </div>
+        <div>
+          <span class="tag">Устраняет</span>
+          <h3>Связывание серы</h3>
+          <p>Второй компонент работает как осадитель: прочно связывает соединения серы, которые уже есть в&nbsp;воде. Имеющийся запах уходит.</p>
+        </div>
+      </div>
+      <div class="notes">
+        <p><strong>Подача прямо в&nbsp;поток</strong>Средство дозируют непосредственно в&nbsp;поток сточных вод.</p>
+        <p><strong>Быстрый эффект</strong>Концентрация сероводорода падает сразу после начала подачи.</p>
+        <p><strong>Меньше затрат</strong>Средство подавляет биогенную серную кислоту, поэтому ремонт сетей нужен реже.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="results">
+    <div class="wrap" data-tabs>
+      <h2>Что&nbsp;показывают полевые измерения</h2>
+      <p class="intro">Три объекта производителя с&nbsp;разной температурой стоков. На&nbsp;каждом протоколе видно, как концентрация газа падает после начала подачи Кальциоферрита. Нажмите на&nbsp;протокол, чтобы открыть его крупно.</p>
+
+      <div class="tabs" role="tablist" aria-label="Условия измерений">
+        <button type="button" role="tab" id="t1" aria-controls="p1" aria-selected="true">Обычный режим</button>
+        <button type="button" role="tab" id="t2" aria-controls="p2" aria-selected="false">Зима, около 0&nbsp;°C</button>
+        <button type="button" role="tab" id="t3" aria-controls="p3" aria-selected="false">Жара, выше 50&nbsp;°C</button>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1">
+        <div>
+          <h3>Резкое снижение H₂S после начала подачи</h3>
+          <p class="when">Наблюдение с&nbsp;24.04.2024, время сервера UTC+2</p>
+          <p>До&nbsp;начала дозирования концентрация газа давала пики почти до&nbsp;700&nbsp;ppm. После включения подачи кривая опустилась к&nbsp;нулю и&nbsp;осталась ровной.</p>
+          <table>
+            <caption>Сводка за&nbsp;весь период наблюдения</caption>
+            <thead><tr><th scope="col">Показатель</th><th scope="col">мин.</th><th scope="col">сред.</th><th scope="col">макс.</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Газ, ppm</th><td>0,00</td><td>6,09</td><td class="max">698,15</td></tr>
+              <tr><th scope="row">Температура, °C</th><td>11,5</td><td>17,3</td><td>22,6</td></tr>
+              <tr><th scope="row">Подача, л/ч</th><td>0,5</td><td>2,6</td><td>3,0</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <figure>
+          <a class="zoom" href="img/field-1.png" data-lightbox data-caption="Обычный режим, наблюдение с 24.04.2024. Красная линия — H₂S, синяя — температура, зелёная — подача реагента."><img src="img/field-1.png" width="1230" height="454" loading="lazy" alt="Протокол измерений: до начала дозирования красная кривая газа даёт пики до 698 ppm, после подъёма зелёной линии подачи опускается к нулю."><span>Открыть крупно</span></a>
+          <figcaption>Протокол производителя. Красная линия&nbsp;— концентрация H₂S, синяя&nbsp;— температура в&nbsp;коллекторе, зелёная&nbsp;— подача реагента; её подъём отмечает начало дозирования.</figcaption>
+        </figure>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2">
+        <div>
+          <h3>Холодные стоки, высокая нагрузка</h3>
+          <p class="when">Наблюдение с&nbsp;26.12.2018, время сервера UTC+1</p>
+          <p>Анаэробные условия возникают и&nbsp;зимой, если нагрузка на&nbsp;сеть высокая. Здесь очень высокую концентрацию газа быстро снизили ниже предельно допустимой для&nbsp;рабочей зоны&nbsp;— <span class="mak">5&nbsp;ppm</span>.</p>
+          <table>
+            <caption>Сводка за&nbsp;весь период наблюдения</caption>
+            <thead><tr><th scope="col">Показатель</th><th scope="col">мин.</th><th scope="col">сред.</th><th scope="col">макс.</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Газ, ppm</th><td>0,00</td><td>9,56</td><td class="max">281,77</td></tr>
+              <tr><th scope="row">Температура, °C</th><td>−0,9</td><td>5,0</td><td>9,3</td></tr>
+              <tr><th scope="row">Подача, л/ч</th><td>0,5</td><td>1,3</td><td>2,5</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <figure>
+          <a class="zoom" href="img/field-2.png" data-lightbox data-caption="Зима, наблюдение с 26.12.2018. Красная линия — H₂S, синяя — температура, зелёная — подача реагента."><img src="img/field-2.png" width="1225" height="473" loading="lazy" alt="Протокол измерений при температуре стоков около нуля: пики газа до 282 ppm до дозирования, после начала подачи кривая опускается к нулю."><span>Открыть крупно</span></a>
+          <figcaption>Протокол производителя. Красная линия&nbsp;— концентрация H₂S, синяя&nbsp;— температура в&nbsp;коллекторе, зелёная&nbsp;— подача реагента.</figcaption>
+        </figure>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p3" aria-labelledby="t3">
+        <div>
+          <h3>Горячие стоки южных стран</h3>
+          <p class="when">Наблюдение с&nbsp;14.05.2024, время сервера UTC+2</p>
+          <p>При&nbsp;температуре выше 50&nbsp;°C гниение и&nbsp;газообразование идут особенно быстро. Средство работает надёжно и&nbsp;в&nbsp;таких условиях&nbsp;— защищает людей и&nbsp;дорогую инфраструктуру.</p>
+          <table>
+            <caption>Сводка за&nbsp;весь период наблюдения</caption>
+            <thead><tr><th scope="col">Показатель</th><th scope="col">мин.</th><th scope="col">сред.</th><th scope="col">макс.</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Газ, ppm</th><td>0,00</td><td>6,14</td><td class="max">59,49</td></tr>
+              <tr><th scope="row">Температура, °C</th><td>52,0</td><td>55,2</td><td>60,0</td></tr>
+              <tr><th scope="row">Подача, л/ч</th><td>9,6</td><td>9,8</td><td>10,0</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <figure>
+          <a class="zoom" href="img/field-3.png" data-lightbox data-caption="Жара, наблюдение с 14.05.2024. Красная линия — H₂S, синяя — температура, зелёная — подача реагента."><img src="img/field-3.png" width="1225" height="503" loading="lazy" alt="Протокол измерений при температуре стоков 52–60 °C: после начала подачи кривая газа опускается к нулю и остаётся низкой."><span>Открыть крупно</span></a>
+          <figcaption>Протокол производителя. Красная линия&nbsp;— концентрация H₂S, синяя&nbsp;— температура в&nbsp;коллекторе, зелёная&nbsp;— подача реагента.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec night" id="monitoring">
+    <div class="wrap">
+      <h2>Онлайн-мониторинг сероводорода</h2>
+      <p class="intro">На&nbsp;сложных объектах подачу можно связать с&nbsp;реальной концентрацией газа. Данные сохраняются на&nbsp;сервере, поэтому результат легко подтвердить документально. Полный комплект оборудования предоставляется по&nbsp;запросу.</p>
+      <ol class="chain">
+        <li><b>Датчик H₂S</b>измеряет концентрацию газа в&nbsp;коллекторе</li>
+        <li><b>GPS-терминал</b>передаёт показания на&nbsp;сервер</li>
+        <li><b>H₂S-сервер</b>хранит данные и&nbsp;рассчитывает дозу</li>
+        <li><b>Дозирование</b>меняется онлайн по&nbsp;фактической нагрузке</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec" id="process">
+    <div class="wrap">
+      <h2>Как мы работаем</h2>
+      <p class="intro">От&nbsp;первого разговора об&nbsp;объекте до&nbsp;минимальной рабочей дозы.</p>
+      <ol class="steps">
+        <li><b>Разбираем задачу</b><span>Где появляется запах, какие сооружения страдают от&nbsp;коррозии, какая нагрузка на&nbsp;сеть.</span></li>
+        <li><b>Выезжаем на&nbsp;объект</b><span>Подбираем точку дозирования и&nbsp;вариант хранения под&nbsp;его условия.</span></li>
+        <li><b>Поставляем средство</b><span>Кальциоферрит подают прямо в&nbsp;поток сточных вод.</span></li>
+        <li><b>Настраиваем дозу</b><span>По&nbsp;запросу подключаем мониторинг H₂S и&nbsp;снижаем подачу до&nbsp;минимальной.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec sec--slab" id="faq">
+    <div class="wrap">
+      <h2>Частые вопросы</h2>
+      <div class="faq">
+        <details>
+          <summary>Почему в&nbsp;коллекторе образуется сероводород?</summary>
+          <p>Бытовые и&nbsp;промышленные стоки долго идут до&nbsp;очистных сооружений. По&nbsp;пути кислород в&nbsp;воде расходуется и&nbsp;начинается гниение. Вместе с&nbsp;другими газами брожения выделяется сероводород&nbsp;— нередко в&nbsp;высокой концентрации.</p>
+        </details>
+        <details>
+          <summary>Чем опасен сероводород?</summary>
+          <p>Он токсичен и&nbsp;повышает риски для&nbsp;здоровья персонала и&nbsp;жителей окрестных домов. Кроме того, газ вызывает коррозию сооружений водоотведения: серьёзные повреждения и&nbsp;дорогой ремонт возможны уже через короткое время.</p>
+        </details>
+        <details>
+          <summary>Как защитить бетон и&nbsp;чугун от&nbsp;коррозии?</summary>
+          <p>Системные средства VTA не&nbsp;дают начаться гниению и&nbsp;активно связывают соединения серы&nbsp;— кислоте просто не&nbsp;из&nbsp;чего образоваться.</p>
+        </details>
+        <details>
+          <summary>Чем Кальциоферрит лучше привычных средств?</summary>
+          <p>Сбалансированный состав даёт двойное действие при&nbsp;высокой стабильности: связанный кислород останавливает гниение, а&nbsp;осадитель прочно удерживает серу. Так средство борется и&nbsp;с&nbsp;коррозией, и&nbsp;с&nbsp;запахом.</p>
+        </details>
+        <details>
+          <summary>Как его дозируют?</summary>
+          <p>Лучше всего&nbsp;— прямо в&nbsp;поток сточных вод. Точку подачи и&nbsp;вариант хранения мы подбираем на&nbsp;объекте под&nbsp;его требования.</p>
+        </details>
+        <details>
+          <summary>Работает ли средство зимой и&nbsp;в&nbsp;жару?</summary>
+          <p>Да. В&nbsp;полевых измерениях производителя температура стоков была от&nbsp;−0,9 до&nbsp;60&nbsp;°C, и&nbsp;после начала подачи концентрация газа на&nbsp;всех объектах опускалась почти до&nbsp;нуля.</p>
+        </details>
+        <details>
+          <summary>Нужна ли сложная автоматика?</summary>
+          <p>Часто нет: Кальциоферрит нередко позволяет обойтись без&nbsp;дорогой измерительной и&nbsp;регулирующей техники. Для&nbsp;сложных объектов по&nbsp;запросу подключаем онлайн-мониторинг сероводорода.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="statement" aria-label="Где применять">
+    <div class="wrap">
+      <p>Кальциоферрит работает на&nbsp;всём пути стоков&nbsp;— от&nbsp;сброса в&nbsp;сеть до&nbsp;очистных сооружений.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <a class="logo" href="#top" aria-label="ООО «Хайгарден» — в начало страницы">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="#E4E5E1"/><circle cx="16" cy="16" r="10" fill="#22272B"/><path d="M6.4 19h19.2A10 10 0 0 1 6.4 19z" fill="#E3B505"/></svg>
+          <span><b>Хайгарден</b><small>ООО «Хайгарден»</small></span>
+        </a>
+        <p>Поставки и&nbsp;продажа Кальциоферрита (VTA Calcoferrit®) для&nbsp;защиты канализационных сетей от&nbsp;сероводорода, запаха и&nbsp;коррозии.</p>
+        <a class="phone" data-phone data-phone-wrap href="#" hidden></a>
+      </div>
+      <div>
+        <h2>Разделы</h2>
+        <nav aria-label="Разделы сайта в подвале">
+          <a href="#about">О&nbsp;компании</a>
+          <a href="#product">Кальциоферрит</a>
+          <a href="#results">Результаты измерений</a>
+          <a href="#process">Как мы работаем</a>
+          <a href="#faq">Вопросы</a>
+        </nav>
+      </div>
+      <div>
+        <h2>Производитель</h2>
+        <span class="name">VTA Austria GmbH</span>
+        Umweltpark 1–3<br>4681 Rottenbach, Австрия
+      </div>
+    </div>
+    <div class="legal">
+      <p>VTA Calcoferrit®&nbsp;— зарегистрированный товарный знак VTA Austria GmbH. Сведения о&nbsp;продукте и&nbsp;протоколы измерений предоставлены производителем.</p>
+      <p>© 2026 ООО «Хайгарден»</p>
+    </div>
+  </div>
+</footer>
+
+<script src="site.js"></script>
+</body>
+</html>
